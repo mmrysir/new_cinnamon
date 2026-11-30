@@ -13,6 +13,8 @@ export const SPA_PROFILE = {
   serviceArea: ["Nungwi, Tanzania", "Zanzibar Island, Tanzania"],
   description:
     "Come and experience the best massage and other spa services at very friendly prices as you enjoy your holiday here in Nungwi ,Zanzibar Island looking forward to have you our esteemed guest.",
+  metaDescription:
+    "Massage, body wraps, waxing, nails & hair in Nungwi, Zanzibar Island. Women-owned spa open daily 09:00–19:00. Appointments required—call 0776 583 434.",
   attributes: [
     "Restroom",
     "Wheelchair accessible seating",

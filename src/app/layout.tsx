@@ -26,9 +26,31 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL(SPA_PROFILE.websiteUrl),
   title: `${SPA_PROFILE.name} | Nungwi, Zanzibar Island`,
-  description: SPA_PROFILE.description,
+  description: SPA_PROFILE.metaDescription,
   alternates: {
-    canonical: "/",
+    canonical: SPA_PROFILE.websiteUrl,
+  },
+  openGraph: {
+    title: `${SPA_PROFILE.name} — Massage & Spa in Nungwi, Zanzibar Island`,
+    description: SPA_PROFILE.metaDescription,
+    url: SPA_PROFILE.websiteUrl,
+    siteName: SPA_PROFILE.name,
+    locale: "en_TZ",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: `${SPA_PROFILE.name} in Nungwi, Zanzibar Island`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${SPA_PROFILE.name} — Massage & Spa in Nungwi, Zanzibar Island`,
+    description: SPA_PROFILE.metaDescription,
+    images: ["/og-image.jpg"],
   },
   icons: {
     icon: "/assets/img/cinnamon-logo.jpeg",
@@ -36,21 +58,50 @@ export const metadata: Metadata = {
   },
 };
 
-const localBusinessJsonLd = {
+const aeoJsonLd = {
   "@context": "https://schema.org",
-  "@type": "DaySpa",
-  name: SPA_PROFILE.name,
-  description: SPA_PROFILE.description,
-  url: SPA_PROFILE.websiteUrl,
-  telephone: SPA_PROFILE.phoneDisplay,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Nungwi",
-    addressRegion: "Nungwi",
-    addressCountry: "TZ",
-  },
-  areaServed: SPA_PROFILE.serviceArea,
-  openingHours: "Mo-Su 09:00-19:00",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SPA_PROFILE.websiteUrl}#website`,
+      url: SPA_PROFILE.websiteUrl,
+      name: SPA_PROFILE.name,
+      description: SPA_PROFILE.description,
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SPA_PROFILE.websiteUrl}#organization`,
+      name: SPA_PROFILE.name,
+      url: SPA_PROFILE.websiteUrl,
+      telephone: SPA_PROFILE.phoneDisplay,
+    },
+    {
+      "@type": ["LocalBusiness", "DaySpa"],
+      "@id": `${SPA_PROFILE.websiteUrl}#business`,
+      name: SPA_PROFILE.name,
+      description: SPA_PROFILE.description,
+      url: SPA_PROFILE.websiteUrl,
+      telephone: SPA_PROFILE.phoneDisplay,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "Nungwi",
+        addressLocality: "Nungwi",
+        addressRegion: "Nungwi",
+        addressCountry: "TZ",
+      },
+      areaServed: [
+        { "@type": "Place", name: "Nungwi, Tanzania" },
+        { "@type": "Place", name: "Zanzibar Island, Tanzania" },
+      ],
+      openingHours: "Mo-Su 09:00-19:00",
+      parentOrganization: {
+        "@id": `${SPA_PROFILE.websiteUrl}#organization`,
+      },
+      isPartOf: {
+        "@id": `${SPA_PROFILE.websiteUrl}#website`,
+      },
+    },
+  ],
 };
 
 import { BookingProvider } from "@/context/BookingContext";
@@ -72,7 +123,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessJsonLd),
+            __html: JSON.stringify(aeoJsonLd),
           }}
         />
       </head>
