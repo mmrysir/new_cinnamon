@@ -42,9 +42,9 @@ export default function Navbar() {
             height={40} 
             className="rounded-full object-cover"
           />
-          <h1 className="text-white text-xl lg:text-2xl font-poppins font-light uppercase tracking-widest">
+          <span className="text-white text-xl lg:text-2xl font-poppins font-light uppercase tracking-widest">
             Cinnamon <span className="hidden sm:inline">Spa</span>
-          </h1>
+          </span>
         </Link>
 
         {/* Desktop Nav */}
@@ -58,6 +58,12 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
+          <a 
+            href="tel:+255776583434"
+            className="text-white/80 hover:text-brand-accent transition-colors text-sm font-medium uppercase tracking-wider"
+          >
+            Call +255 776 583 434
+          </a>
           <Link 
             href="#book" 
             className="border-2 border-brand-accent text-white px-6 py-2 rounded-full text-xs font-semibold uppercase tracking-widest hover:bg-brand-accent transition-all duration-300 ml-4"
@@ -121,6 +127,14 @@ export default function Navbar() {
                 </motion.div>
               ))}
             </nav>
+
+            <a 
+              href="tel:+255776583434"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="text-white text-2xl font-playfair hover:text-brand-accent transition-colors"
+            >
+              Call +255 776 583 434
+            </a>
 
             <motion.div
               initial={{ opacity: 0, y: 20 }}

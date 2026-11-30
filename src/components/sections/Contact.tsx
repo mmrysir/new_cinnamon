@@ -49,7 +49,11 @@ export default function Contact() {
               </div>
               <div>
                 <h4 className="text-lg font-playfair font-bold text-gray-900">Call</h4>
-                <p className="text-gray-600 text-sm">+255776583434</p>
+                <p className="text-gray-600 text-sm">
+                  <a href="tel:+255776583434" className="hover:text-brand-accent transition-colors">
+                    Call +255 776 583 434
+                  </a>
+                </p>
               </div>
             </div>
           </div>

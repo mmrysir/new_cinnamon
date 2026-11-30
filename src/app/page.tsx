@@ -8,6 +8,7 @@ import Contact from "@/components/sections/Contact";
 import Instagram from "@/components/sections/Instagram";
 import Booking from "@/components/sections/Booking";
 import ScrollReveal from "@/components/ui/ScrollReveal";
+import FaqSection from "@/components/FaqSection";
 
 export default function Home() {
   const jsonLd = {
@@ -114,6 +115,10 @@ export default function Home() {
       
       <ScrollReveal direction="up">
         <Contact />
+      </ScrollReveal>
+
+      <ScrollReveal direction="up">
+        <FaqSection />
       </ScrollReveal>
     </main>
   );

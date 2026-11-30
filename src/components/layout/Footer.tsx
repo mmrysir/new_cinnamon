@@ -39,15 +39,29 @@ export default function Footer() {
                 </a>
               ))}
             </div>
+            <div className="flex items-center gap-3">
+              <a 
+                href="tel:+255776583434"
+                className="text-gray-400 hover:text-brand-accent transition-colors text-sm font-poppins"
+              >
+                Call +255 776 583 434
+              </a>
+            </div>
           </div>
 
           <div>
             <h4 className="text-lg font-playfair font-bold mb-8 decoration-brand-accent decoration-2 underline-offset-8 underline">Useful Links</h4>
             <ul className="space-y-4 text-gray-400 text-sm font-poppins">
-              {['Home', 'About Us', 'Services', 'Terms of Service', 'Privacy Policy'].map((link) => (
-                <li key={link}>
-                  <Link href="#" className="hover:text-brand-accent transition-colors flex items-center gap-2">
-                    <span className="text-brand-accent">›</span> {link}
+              {[
+                { name: 'Home', href: '/' },
+                { name: 'About Us', href: '/about' },
+                { name: 'Services', href: '/services' },
+                { name: 'Terms of Service', href: '#' },
+                { name: 'Privacy Policy', href: '/privacy-policy' },
+              ].map((link) => (
+                <li key={link.name}>
+                  <Link href={link.href} className="hover:text-brand-accent transition-colors flex items-center gap-2">
+                    <span className="text-brand-accent">›</span> {link.name}
                   </Link>
                 </li>
               ))}

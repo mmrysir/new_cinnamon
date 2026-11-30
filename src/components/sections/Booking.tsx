@@ -1,6 +1,7 @@
 "use client";
 
 import { useBooking } from "@/context/BookingContext";
+import { SPA_PROFILE } from "@/data/spaProfile";
 import { MessageSquare, ShieldCheck, Heart, Sparkles } from "lucide-react";
 
 export default function Booking() {
@@ -36,6 +37,24 @@ export default function Booking() {
               <MessageSquare size={20} />
               Open Booking Form
             </button>
+          </div>
+
+          <div className="pt-8 flex flex-col sm:flex-row justify-center items-center gap-6">
+            <a 
+              href={SPA_PROFILE.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#25D366] text-white px-8 py-4 rounded-full font-bold uppercase tracking-widest text-sm hover:bg-[#128C7E] transition-all shadow-xl flex items-center justify-center gap-3"
+            >
+              <MessageSquare size={20} />
+              Book on WhatsApp
+            </a>
+            <a 
+              href="tel:+255776583434"
+              className="text-white/80 hover:text-brand-accent font-poppins text-sm uppercase tracking-widest transition-colors"
+            >
+              Call +255 776 583 434
+            </a>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-3 gap-8 pt-16 border-t border-white/10 mt-16">

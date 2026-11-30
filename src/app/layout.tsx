@@ -5,6 +5,7 @@ import "./globals.css";
 import FloatingBookButton from "@/components/layout/FloatingBookButton";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import { SPA_PROFILE } from "@/data/spaProfile";
 
 const openSans = Open_Sans({
   variable: "--font-open-sans",
@@ -23,19 +24,38 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Cinnamon Spa & Massage | Zanzibar",
-  description: "Located at Cinnamon Spa, Zanzibar. Directly on the beach, our spa location and massage team will help you get rid of the tension.",
+  metadataBase: new URL(SPA_PROFILE.websiteUrl),
+  title: `${SPA_PROFILE.name} | Nungwi, Zanzibar Island`,
+  description: SPA_PROFILE.description,
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: "/assets/img/cinnamon-logo.jpeg",
     apple: "/assets/img/cinnamon-logo.jpeg",
   },
 };
 
+const localBusinessJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "DaySpa",
+  name: SPA_PROFILE.name,
+  description: SPA_PROFILE.description,
+  url: SPA_PROFILE.websiteUrl,
+  telephone: SPA_PROFILE.phoneDisplay,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Nungwi",
+    addressRegion: "Nungwi",
+    addressCountry: "TZ",
+  },
+  areaServed: SPA_PROFILE.serviceArea,
+  openingHours: "Mo-Su 09:00-19:00",
+};
+
 import { BookingProvider } from "@/context/BookingContext";
 import BookingModal from "@/components/ui/BookingModal";
 import BookingCartIndicator from "@/components/layout/BookingCartIndicator";
-
-import seoData from "../../seo.json";
 
 export default function RootLayout({
   children,
@@ -51,7 +71,9 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&display=swap" rel="stylesheet" />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(seoData) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessJsonLd),
+          }}
         />
       </head>
       {/* Google Analytics */}

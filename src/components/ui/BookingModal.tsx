@@ -232,6 +232,15 @@ export default function BookingModal() {
                 Send to WhatsApp
               </button>
             </div>
+            <div className="pt-6 flex justify-center">
+              <a 
+                href="tel:+255776583434"
+                className="w-full border border-gray-100 text-gray-900 py-5 rounded-2xl flex items-center justify-center gap-3 hover:bg-gray-50 transition-all shadow-xl font-bold uppercase tracking-widest text-sm"
+              >
+                <span className="material-symbols-outlined text-[20px]">call</span>
+                Or Call +255 776 583 434
+              </a>
+            </div>
           </div>
         )}
       </div>
