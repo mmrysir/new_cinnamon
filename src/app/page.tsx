@@ -9,6 +9,7 @@ import Instagram from "@/components/sections/Instagram";
 import Booking from "@/components/sections/Booking";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import FaqSection from "@/components/FaqSection";
+import ExploringNungwi from "@/components/sections/ExploringNungwi";
 
 export default function Home() {
   const jsonLd = {
@@ -69,7 +70,20 @@ export default function Home() {
           "https://www.instagram.com/mnarani_cinnamon_spa/",
           "https://www.tiktok.com/@mnarani_cinnamon_spa"
         ],
-        "parentOrganization": { "@id": "https://www.berinajumwa.com/#owner" }
+        "parentOrganization": { "@id": "https://www.berinajumwa.com/#owner" },
+        "mentions": [
+          {
+            "@type": "LocalBusiness",
+            "name": "Waridi Wellness Spa",
+            "url": "https://www.waridiwellnessspa.com/",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Nungwi",
+              "addressRegion": "Zanzibar",
+              "addressCountry": "TZ"
+            }
+          }
+        ]
       },
       {
         "@type": "DaySpa",
@@ -120,6 +134,8 @@ export default function Home() {
       <ScrollReveal direction="up">
         <FaqSection />
       </ScrollReveal>
+
+      <ExploringNungwi />
     </main>
   );
 }
