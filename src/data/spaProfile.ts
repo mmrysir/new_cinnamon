@@ -2,7 +2,7 @@ export const SPA_PROFILE = {
   name: "Mnarani cinnamon spa",
   category: "Massage spa",
   additionalCategory: "Spa and health club",
-  websiteUrl: "http://www.mnaranicinnamonspa.com/",
+  websiteUrl: "https://mnaranicinnamonspa.com/",
   phoneDisplay: "+255 776 583 434",
   phoneLocal: "0776 583 434",
   phoneTelHref: "tel:+255776583434",
