@@ -2,14 +2,6 @@ import { Treatment } from "@/types";
 
 export const treatments: Treatment[] = [
   {
-    id: 1,
-    name: "Hands and Feet",
-    price: "$25",
-    description: "A thorough grooming to your hands or feet that will condition, nourish and soften them using a cocktail of our rich natural oils. This treatment includes exfoliating, massage, and nail care.",
-    image: "/assets/img/bg.jpeg",
-    category: "beauty"
-  },
-  {
     id: 2,
     name: "African Facial",
     price: "$30",
@@ -64,5 +56,112 @@ export const treatments: Treatment[] = [
     description: "Refresh your whole body with a deep detoxifying and nourishing natural body scrub using local ingredients like coffee, sea salt, or cinnamon.",
     image: "/assets/img/detrox.jpg",
     category: "scrub"
+  },
+  {
+    id: 9,
+    name: "Pedicure",
+    price: "$25",
+    category: "beauty",
+    group: "Nails"
+  },
+  {
+    id: 10,
+    name: "Manicure",
+    price: "$20",
+    category: "beauty",
+    group: "Nails"
+  },
+  {
+    id: 1,
+    name: "Hands & feet",
+    price: "$30",
+    description: "A thorough grooming to your hands or feet that will condition, nourish and soften them using a cocktail of our rich natural oils. This treatment includes exfoliating, massage, and nail care.",
+    image: "/assets/img/bg.jpeg",
+    category: "beauty",
+    group: "Nails"
+  },
+  {
+    id: 11,
+    name: "Pedicure with gel polish",
+    price: "$30",
+    category: "beauty",
+    group: "Nails"
+  },
+  {
+    id: 12,
+    name: "Manicure with gel polish",
+    price: "$25",
+    category: "beauty",
+    group: "Nails"
+  },
+  {
+    id: 13,
+    name: "Hands & feet with gel polish",
+    price: "$40",
+    category: "beauty",
+    group: "Nails"
+  },
+  {
+    id: 14,
+    name: "Acrylic nails, tips, stick-ons",
+    price: "$35",
+    category: "beauty",
+    group: "Nails"
+  },
+  {
+    id: 15,
+    name: "Bikini line",
+    price: "$30",
+    category: "beauty",
+    group: "Waxing"
+  },
+  {
+    id: 16,
+    name: "Full leg",
+    price: "$35",
+    category: "beauty",
+    group: "Waxing"
+  },
+  {
+    id: 17,
+    name: "Half leg",
+    price: "$20",
+    category: "beauty",
+    group: "Waxing"
+  },
+  {
+    id: 18,
+    name: "Full arm",
+    price: "$30",
+    category: "beauty",
+    group: "Waxing"
+  },
+  {
+    id: 19,
+    name: "Half arm",
+    price: "$20",
+    category: "beauty",
+    group: "Waxing"
+  },
+  {
+    id: 20,
+    name: "Underarm",
+    price: "$15",
+    category: "beauty",
+    group: "Waxing"
+  },
+  {
+    id: 21,
+    name: "Hair plaiting",
+    price: "from $30",
+    category: "beauty",
+    group: "Hair & Henna"
+  },
+  {
+    id: 22,
+    name: "Henna",
+    price: "$10",
+    category: "beauty",
+    group: "Hair & Henna"
   }
 ];

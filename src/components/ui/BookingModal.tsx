@@ -78,9 +78,15 @@ export default function BookingModal() {
                     onClick={() => handleAddFromModal(service)}
                   >
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-lg overflow-hidden relative shrink-0">
-                        <Image src={service.image} alt={service.name} fill className="object-cover" />
-                      </div>
+                      {service.image ? (
+                        <div className="w-10 h-10 rounded-lg overflow-hidden relative shrink-0">
+                          <Image src={service.image} alt={service.name} fill className="object-cover" />
+                        </div>
+                      ) : (
+                        <div className="w-10 h-10 rounded-lg bg-brand-cream flex items-center justify-center shrink-0">
+                          <span className="material-symbols-outlined text-brand-accent text-[18px]">spa</span>
+                        </div>
+                      )}
                       <div>
                         <h5 className="font-bold text-brand-dark text-xs leading-tight">{service.name}</h5>
                         <p className="text-brand-accent font-bold text-[10px]">{service.price}</p>
@@ -126,9 +132,15 @@ export default function BookingModal() {
                     className="flex items-center justify-between p-4 bg-gray-50 rounded-2xl border border-gray-100 group hover:border-brand-accent/20 transition-all"
                   >
                     <div className="flex items-center gap-4">
-                      <div className="w-12 h-12 rounded-xl overflow-hidden relative shrink-0">
-                        <Image src={service.image} alt={service.name} fill className="object-cover" />
-                      </div>
+                      {service.image ? (
+                        <div className="w-12 h-12 rounded-xl overflow-hidden relative shrink-0">
+                          <Image src={service.image} alt={service.name} fill className="object-cover" />
+                        </div>
+                      ) : (
+                        <div className="w-12 h-12 rounded-xl bg-brand-cream flex items-center justify-center shrink-0">
+                          <span className="material-symbols-outlined text-brand-accent text-[20px]">spa</span>
+                        </div>
+                      )}
                       <div>
                         <h5 className="font-playfair font-bold text-brand-dark text-sm leading-tight">{service.name}</h5>
                         <p className="text-brand-accent font-bold text-xs">{service.price}</p>
