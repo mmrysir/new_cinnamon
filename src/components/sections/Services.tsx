@@ -240,9 +240,13 @@ export default function Services() {
         </AnimatePresence>
 
         <div className="text-center mt-12">
-          <button className="bg-brand-dark text-white px-8 py-3 rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-brand-accent transition-all shadow-lg">
+          <a
+            href="/Cinnamon_Spa_Menu_2027_large_text.pdf"
+            download="Cinnamon_Spa_Menu_2027_large_text.pdf"
+            className="inline-block bg-brand-dark text-white px-8 py-3 rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-brand-accent transition-all shadow-lg"
+          >
             Download Price List
-          </button>
+          </a>
         </div>
       </div>
     </section>

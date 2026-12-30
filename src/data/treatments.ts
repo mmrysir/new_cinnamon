@@ -20,7 +20,7 @@ export const treatments: Treatment[] = [
   {
     id: 4,
     name: "Stress Relief",
-    price: "$15",
+    price: "$20",
     description: "A unique deep style massage that highlights the back, shoulders and neck releasing pressure on accumulated points caused by everyday stress.",
     image: "/assets/img/one.jpg",
     category: "massage"
